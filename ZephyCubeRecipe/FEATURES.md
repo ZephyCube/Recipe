@@ -1,4 +1,4 @@
-# ZephyCube Recipe 1.0.0
+# ZephyCube Recipe 1.0.2
 
 Data-only pack (no scripts), so it has no on/off command: remove the pack to turn it off.
 
